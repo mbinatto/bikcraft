@@ -1,0 +1,79 @@
+:root {
+  --cc00: #fff;
+  --cc01: #f7f7f7;
+  --cc02: #ededed;
+  --cc03: #dedede;
+  --cc04: #ccc;
+  --cc05: #b2b2b2;
+  --cc06: #9c9c9c;
+  --cc07: #717171;
+  --cc08: #595959;
+  --cc09: #404040;
+  --cc10: #2e2e2e;
+  --cc11: #111;
+  --cc12: #000;
+  --cp1: #ffbb00;
+  --cp2: #e4a30b;
+  --cp3: #a66f00;
+  --cp4: #664400;
+  --cp5: #332200;
+
+  /* Gradiente de Cinza */
+  .cc00 {
+    color: #fff;
+  }
+  .cc01 {
+    color: #f7f7f7;
+  }
+  .cc02 {
+    color: #ededed;
+  }
+  .cc03 {
+    color: #dedede;
+  }
+  .cc04 {
+    color: #ccc;
+  }
+  .cc05 {
+    color: #b2b2b2;
+  }
+  .cc06 {
+    color: #9c9c9c;
+  }
+  .cc07 {
+    color: #717171;
+  }
+  .cc08 {
+    color: #595959;
+  }
+  .cc09 {
+    color: #404040;
+  }
+  .cc10 {
+    color: #2e2e2e;
+  }
+  .cc11 {
+    color: #111;
+  }
+  .cc12 {
+    color: #000;
+  }
+
+  /* Gradiente de Amarelo */
+  .cp1 {
+    color: #ffbb00;
+  }
+  .cp2 {
+    color: #e4a30b;
+  }
+  .cp3 {
+    color: #a66f00;
+  }
+  .cp4 {
+    color: #664400;
+  }
+  .cp5 {
+    color: #332200;
+  }
+}
+/* Utilizar var nas cores das classes, aqui não está por motivos de preguiça */
