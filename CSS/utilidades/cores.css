@@ -17,63 +17,62 @@
   --cp3: #a66f00;
   --cp4: #664400;
   --cp5: #332200;
-
-  /* Gradiente de Cinza */
-  .cc00 {
-    color: #fff;
-  }
-  .cc01 {
-    color: #f7f7f7;
-  }
-  .cc02 {
-    color: #ededed;
-  }
-  .cc03 {
-    color: #dedede;
-  }
-  .cc04 {
-    color: #ccc;
-  }
-  .cc05 {
-    color: #b2b2b2;
-  }
-  .cc06 {
-    color: #9c9c9c;
-  }
-  .cc07 {
-    color: #717171;
-  }
-  .cc08 {
-    color: #595959;
-  }
-  .cc09 {
-    color: #404040;
-  }
-  .cc10 {
-    color: #2e2e2e;
-  }
-  .cc11 {
-    color: #111;
-  }
-  .cc12 {
-    color: #000;
-  }
-
-  /* Gradiente de Amarelo */
-  .cp1 {
-    color: #ffbb00;
-  }
-  .cp2 {
-    color: #e4a30b;
-  }
-  .cp3 {
-    color: #a66f00;
-  }
-  .cp4 {
-    color: #664400;
-  }
-  .cp5 {
-    color: #332200;
-  }
 }
-/* Utilizar var nas cores das classes, aqui não está por motivos de preguiça */
+
+/* Gradiente de Cinza */
+.cc00 {
+  color: var(--cc00);
+}
+.cc01 {
+  color: var(--cc01);
+}
+.cc02 {
+  color: var(--cc02);
+}
+.cc03 {
+  color: var(--cc03);
+}
+.cc04 {
+  color: var(--cc04);
+}
+.cc05 {
+  color: var(--cc05);
+}
+.cc06 {
+  color: var(--cc06);
+}
+.cc07 {
+  color: var(--cc07);
+}
+.cc08 {
+  color: var(--cc08);
+}
+.cc09 {
+  color: var(--cc09);
+}
+.cc10 {
+  color: var(--cc10);
+}
+.cc11 {
+  color: var(--cc11);
+}
+.cc12 {
+  color: var(--cc12);
+}
+
+/* Gradiente de Amarelo */
+.cp1 {
+  color: var(--cp1);
+}
+.cp2 {
+  color: var(--cp2);
+}
+.cp3 {
+  color: var(--cp3);
+}
+.cp4 {
+  color: var(--cp4);
+}
+.cp5 {
+  color: var(--cp5);
+}
